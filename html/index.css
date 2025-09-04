@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+.relative-box{
+    width: 400px;
+    text-align: center;
+    height: 400px;
+    background-color: #603574;
+    position: relative;
+    left: 40px;
+    padding: 40px;
+    margin: 40px;
+    border: 2px solid red;
+}
+
+.absolute-box{
+     width: 150px;
+     padding: 10px 15px;
+    position: absolute;
+    top: 70px;
+    
+    right: -20px;
+    background-color: #ffc400;
+    border-radius: 15px 15px 15px  0;
+    color: white;
+    font-weight: 600;
+    text-transform: capitalize;
+
+}
+i{
+    color: #ff0000;
+}

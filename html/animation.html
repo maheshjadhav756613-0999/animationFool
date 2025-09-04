@@ -1,0 +1,54 @@
+<html>
+	<head>
+		<title>
+			Animation
+		</title>
+		<style>
+			*{
+				margin:0;
+				padding:0;
+				box-sizing:border-box;
+			}
+			html,body{
+				height:100%;
+				width:100%;
+				}
+			body{
+				display:flex;
+				justify-content:center;
+				align-items:center;
+				background-color:pink;
+				}
+			.demo{
+				height:300px;
+				width:300px;
+				background-color:green;
+				animation:shake 1s infinite ease-in-out;
+			}
+
+			.demo:hover{
+				
+			}
+
+			@keyframes shake{
+				0%{
+					transform: translateX(-10px);
+					background-color:blue;
+				}
+				50%{
+					transform:translateX(10px);
+					background-color:red;
+				}
+				100%{
+					transform:translateX(-10px);
+					background-color:yellow;
+				}
+
+			}
+		</style>
+	</head>
+	<body>
+		<div class="demo">
+		</div>
+	</body>
+</html>
